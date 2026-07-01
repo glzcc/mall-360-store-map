@@ -1,0 +1,73 @@
+{
+  "name": "mall-360-store-map",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A Vue 3 interactive 360-degree 3D mall floor map with editable shops and custom drawing tools.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glzcc/mall-360-store-map.git"
+  },
+  "bugs": {
+    "url": "https://github.com/glzcc/mall-360-store-map/issues"
+  },
+  "homepage": "https://github.com/glzcc/mall-360-store-map#readme",
+  "keywords": [
+    "vue",
+    "three",
+    "threejs",
+    "mall",
+    "store-map",
+    "indoor-map",
+    "floor-map",
+    "3d-map",
+    "shop-editor"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/mall-360-store-map.umd.js",
+  "module": "./dist/mall-360-store-map.es.js",
+  "types": "./dist/index.d.ts",
+  "style": "./dist/style.css",
+  "files": [
+    "dist",
+    "docs/assets",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/mall-360-store-map.es.js",
+      "require": "./dist/mall-360-store-map.umd.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": [
+    "*.css",
+    "**/*.css",
+    "*.vue"
+  ],
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run build:lib && npm run build:types",
+    "build:demo": "vue-tsc --noEmit && vite build",
+    "build:lib": "vite build --config vite.lib.config.ts",
+    "build:types": "vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.22.0",
+    "three": "^0.171.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vue-tsc": "^2.2.0"
+  }
+}
