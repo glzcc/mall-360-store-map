@@ -2,6 +2,8 @@
 
 Vue 3 商场 360 度 3D 楼层地图组件，支持 1-5 楼叠层查看、单层查看、商铺编辑、自定义绘制店铺区域、图标和名称修改。
 
+[在线预览](https://glzcc.github.io/mall-360-store-map/)
+
 ![Mall 360 Store Map preview](./docs/assets/mall-360-store-map-preview.png)
 
 ## 适用场景
