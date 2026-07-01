@@ -1,6 +1,6 @@
 {
   "name": "@gl-zcc/mall-360-store-map",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": false,
   "description": "A Vue 3 interactive 360-degree 3D mall floor map with editable shops and custom drawing tools.",
   "repository": {
